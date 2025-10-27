@@ -1,2 +1,10 @@
-custom:
-  name: srivatsan
+spring:
+  datasource:
+   url: jdbc:mysql://localhost:3306/test
+   username: root
+   password: srivatsan
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
